@@ -35,6 +35,9 @@ object RangerApplog {
         config.isMacEnable = isMacEnable //是否要获取Mac地址【隐私合规】
         config.isAndroidIdEnabled = isAndroidIdEnabled //是否要获取Android_id【隐私合规】
         config.isOaidEnabled = isOaidEnabled //是否要获取OAID【隐私合规】
+        config.isImeiEnable = false //关闭imei【隐私合规】
+        config.isIccIdEnabled = false //关闭iccid【隐私合规】
+        config.isSerialNumberEnable = false //关闭SN序列号【隐私合规】
         AppLog.setClipboardEnabled(true) // 用于广告监测中的裂变
         AppLog.init(application!!, config) //初始化
 
