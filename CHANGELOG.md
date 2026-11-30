@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## 3.9.7
+
+- 显式声明关闭IMEI、ICCID、SN等，用于合规
+- 升级Android SDK至6.17.11
+
 ## 3.9.6
 
 - 修复iOS依赖引入的问题
